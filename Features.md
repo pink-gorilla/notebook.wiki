@@ -14,6 +14,35 @@ Important
 - clojurescript build system that allows plugins from other projects not known to notebook developers.
 - link to other workbooks (multi notebook courses are frequent, complex analysis needs multiple notebooks) 
 - so we need a view only layer? The only reason can be performance because viewer does not need a running repl.. So viewer hosting might be different technology. View build should be separate? 
+- replikativ so Realtime server data will be refreshed in client. Use case: cron type batch recalcs or Realtime sensor data
+
+Awb99:
+- vega
+- highcharts
+- gorilla plot
+- aggrid
+- dataframe helpers
+
+Example notebooks:
+- graphs / loom (dependency visualization) 
+- modern vega Charts
+- core matrix - Google page rank
+- 3d renderer
+- sound generation
+- big data 
+
+Contact 
+- jonny epsilon 
+- gorilla repl forkers
+- gorilla repl notebook users 
+- data scientists who gave talks 
+- popular visualization and machine learning library authors 
+
+
+
+
+
+
 
 
 
